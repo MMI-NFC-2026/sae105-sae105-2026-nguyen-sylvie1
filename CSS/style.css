@@ -39,8 +39,24 @@
   --font-size-family-secondary: Barlow;
 }
 
+@font-face {
+  font-family: "Barlow";
+  src: url("../assets/fonts/Barlow-regular.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Barlow Condensed";
+  src: url("../assets/fonts/Barlow-Condensed-extrabold.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+}
+
 body {
-  font-family: (var(--font-size-family-secondary), );
+  font-family: var(--font-size-family-secondary), sans-serif;
   color: var(--color-text-primary);
   background-color: var(--color-surface-primary);
   font-size: var(--font-size-body);
@@ -48,12 +64,14 @@ body {
 
 h1 {
   font-family: var(--font-size-family-primary);
+  font-weight: 800;
   font-size: var(--font-size-heading-1);
   color: var(--color-text-primary);
 }
 
 h2 {
   font-family: var(--font-size-family-primary);
+  font-weight: 800;
   font-size: var(--font-size-heading-2);
   color: var(--color-text-primary);
 }
