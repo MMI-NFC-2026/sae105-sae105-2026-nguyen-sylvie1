@@ -9,9 +9,119 @@
     <header>
         <img src="../assets/icons/logo-eclair.svg" alt="Logo de l'entreprise">
         <p>haut tension</p>
+        <button type="submit">
         <img src="../assets/icons/menu.svg" alt="humberger menu">
+    </button>
     </header>
+    <h1>La programmation</h1>
+    <p>Grande salle : 400 places debout. Club : 120 places, en partie assises. Tarif réduit pour les moins de 25 ans, les demandeurs d’emploi et les adhérents.</p>
+    <form id="filtres-concerts">
+        <p>Filtrer la programmation</p>
+        <label for="style">Style</label>
+        <select id="style" name="style">
+            <option value="tous">Tous</option>
+            <option value="rock">Rock</option>
+            <option value="electro">Electro</option>
+            <option value="rap">Rap</option>
+            <option value="chanson">Chanson</option>
+            <option value="jazz">Jazz</option>
+            <option value="rencontre">Rencontre</option>
+        </select>
+        <label for="mois">Mois</label>
+        <select id="mois" name="mois">
+            <option value="tous">Tous</option>
+            <option value="janvier">Janvier</option>
+            <option value="fevrier">Février</option>
+        </select>
+        <button type="submit">
+            Filtrer
+        <img src="../assets/icons/fleche.svg" alt="fleche vers la droite">
+        </button>
+    </form>
+    <p id="nombre-concerts" aria-live="polite">6 concerts en janvier et février</p>
+    <div class="concert" data-style="rock" data-month="janvier">
+        <img src="../medias/item-1-les-abeilles-electriques.jpg" alt="Les Abeilles Electriques">
+        <p>Rock</p>
+        <p>Les Abeilles Electriques</p>
+        <img src="../assets/icons/calendrier.svg" alt="Horloge">
+        <time datetime="2027-01-15">Ven. 15 janv. · 20 h 30</time>
+        <img src="../assets/icons/lieu.svg" alt="lieu">
+        <p>Grande salle · 18 €</p>
+    </div>
+    <div class="concert" data-style="electro" data-month="janvier">
+        <img src="../medias/item-2-nila.jpg" alt="Nila">
+        <p>Electro</p>
+        <p>Nila</p>
+        <img src="../assets/icons/calendrier.svg" alt="Horloge">
+        <time datetime="2027-01-16">Sam. 16 janv. · 22 h</time>
+        <img src="../assets/icons/lieu.svg" alt="lieu">
+        <p>Grande salle · 15€</p>
+    </div>
+        <div class="concert" data-style="jazz" data-month="janvier">
+        <img src="../medias/item-3-kassim-et-la-Fanfare-du-Nord.jpg" alt="Kassim">
+        <p>Jazz</p>
+        <p>Kassim et la Fanfare du Nord</p>
+        <img src="../assets/icons/calendrier.svg" alt="Horloge">
+        <time datetime="2027-01-15">Jeu. 21 janv. · 20 h</time>
+        <img src="../assets/icons/lieu.svg" alt="lieu">
+        <p>Club · 12 €</p>
+    </div>
+     <div class="concert" data-style="rencontre" data-month="janvier">
+        <img src="../medias/item-4-tremplin-jeunes-talents.jpg" alt="Tremplin jeunes talents">
+        <p>Rencontre</p>
+        <p>Tremplin jeunes talents</p>
+        <img src="../assets/icons/calendrier.svg" alt="Horloge">
+        <time datetime="2027-01-23">Sam. 23 janv. · 19 h</time>
+        <img src="../assets/icons/lieu.svg" alt="lieu">
+        <p>Grande salle · gratuit</p>
+    </div>
+      <div class="concert" data-style="chanson" data-month="janvier">
+        <img src="../medias/item-5-mira-loup.jpg" alt="Mira-loup">
+        <p>Chanson</p>
+        <p>Mira loup</p>
+        <img src="../assets/icons/calendrier.svg" alt="Horloge">
+        <time datetime="2027-01-29">Ven. 29 janv. · 20 h 30</time>
+        <img src="../assets/icons/lieu.svg" alt="lieu">
+        <p>Club · 14 €</p>
+    </div>
+    <div class="concert" data-style="rap" data-month="fevrier">
+        <img src="../medias/item-6-bruit-blanc.jpg" alt="Bruit Blanc">
+        <p>Rap</p>
+        <p>Bruit Blanc</p>
+        <img src="../assets/icons/calendrier.svg" alt="Horloge">
+        <time datetime="2027-02-06">Sam. 6 févr. · 21h</time>
+        <img src="../assets/icons/lieu.svg" alt="lieu">
+        <p>Grande salle · 20 €</p>
+    </div>
+    <script>
+        const formulaireFiltres = document.querySelector("#filtres-concerts");
+        const filtreStyle = document.querySelector("#style");
+        const filtreMois = document.querySelector("#mois");
+        const concerts = document.querySelectorAll(".concert");
+        const nombreConcerts = document.querySelector("#nombre-concerts");
 
+        function filtrerConcerts() {
+            let nombreAffiche = 0;
+
+            concerts.forEach((concert) => {
+                const correspondStyle = filtreStyle.value === "tous" || concert.dataset.style === filtreStyle.value;
+                const correspondMois = filtreMois.value === "tous" || concert.dataset.month === filtreMois.value;
+                const estVisible = correspondStyle && correspondMois;
+
+                concert.hidden = !estVisible;
+                if (estVisible) nombreAffiche++;
+            });
+
+            nombreConcerts.textContent = `${nombreAffiche} concert${nombreAffiche > 1 ? "s" : ""}`;
+        }
+
+        filtreStyle.addEventListener("change", filtrerConcerts);
+        filtreMois.addEventListener("change", filtrerConcerts);
+        formulaireFiltres.addEventListener("submit", (event) => {
+            event.preventDefault();
+            filtrerConcerts();
+        });
+    </script>
     <footer>
         <img src="../assets/icons/logo-eclair.svg" alt="Logo de l'entreprise">
         <h1>haut tension</h1>
@@ -20,10 +130,10 @@
         <p>billetterie du mardi au vendredi, 14 h – 18 h · les soirs de concert dès l’ouverture des portes</p>
         <p>billetterie@haute-tension.fr</p>
         <p>03 51 01 00 55</p>
-        <a href="../concerts.html">Programme</a>
-        <a href="../contact.html">Contact</a>
-        <a href="../la-salle.html">La Salle</a>
-        <a href="../mentions-legales.html">Mentions légales</a>
+        <a href="../concerts.html">Programme</a><br>
+        <a href="../contact.html">Contact</a><br>
+        <a href="../la-salle.html">La Salle</a><br>
+        <a href="../mentions-legales.html">Mentions légales</a><br>
         <p>© 2027 Haute Tension — association loi 1901</p>
 </body>
 </html>
