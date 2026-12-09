@@ -1,0 +1,65 @@
+/* Chartes */
+:root {
+  --accent-primary: #d0182a;
+  --color-background: #ffffff;
+  --color-background-2: #0d0d0d;
+  --color-border: #0d0d0d;
+  --color-error: #ff0000;
+  --color-overlay-1: #0d0d0d26;
+  --color-overlay-2: #0d0d0d8c;
+  --color-overlay-3: #0d0d0deb;
+  --color-primary: #d0182a;
+  --color-secondary: #ffe600;
+  --color-success: #00ff1a;
+  --color-tertiary: #1d3fd1;
+  --color-surface-inverse: #ffe600;
+  --color-surface-primary: #f1f1ee;
+  --color-surface-secondary: #ffffff;
+  --color-surface-tertiary: #f2f2f2;
+  --color-text-primary: #0d0d0d;
+  --color-text-secondary: #4a4a4a;
+  --color-text-text-inverse: #ffffff;
+  /* number */
+  --radius-none: 0rem;
+  --spacing-8: 0.5rem;
+  --spacing-12: 0.75rem;
+  --spacing-16: 1rem;
+  --spacing-20: 1.25rem;
+  --spacing-24: 1.5rem;
+  --spacing-32: 2rem;
+  /* string */
+  --font-size-body-2: 14px;
+  --font-size-small: 14px;
+  --font-size-body: 16px;
+  --font-size-caption: 16px;
+  --font-size-heading-3: 20px;
+  --font-size-heading-2: 40px;
+  --font-size-heading-1: 50px;
+  --font-size-family-primary: Barlow Condensed;
+  --font-size-family-secondary: Barlow;
+}
+
+body {
+  font-family: (var(--font-size-family-secondary), );
+  color: var(--color-text-primary);
+  background-color: var(--color-surface-primary);
+  font-size: var(--font-size-body);
+}
+
+h1 {
+  font-family: var(--font-size-family-primary);
+  font-size: var(--font-size-heading-1);
+  color: var(--color-text-primary);
+}
+
+h2 {
+  font-family: var(--font-size-family-primary);
+  font-size: var(--font-size-heading-2);
+  color: var(--color-text-primary);
+}
+
+h3 {
+  font-family: var(--font-size-family-primary);
+  font-size: var(--font-size-heading-3);
+  color: var(--color-text-primary);
+}
