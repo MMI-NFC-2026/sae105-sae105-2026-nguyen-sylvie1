@@ -475,9 +475,30 @@ header > img {
 .site-menu:popover-open {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
+  align-items: flex-start;
+  justify-content: flex-start;
   gap: var(--spacing-20);
+}
+
+.site-menu-brand {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-12);
+  margin-bottom: var(--spacing-4);
+  color: var(--color-text-text-inverse);
+  font-family: var(--font-size-family-primary);
+  font-size: var(--font-size-heading-4);
+  font-weight: 600;
+}
+
+.site-menu-logo {
+  display: block;
+  width: 2rem;
+  height: 2rem;
+  flex: 0 0 auto;
+  background-color: var(--color-secondary);
+  -webkit-mask: url("../assets/icons/logo-eclair.svg") center / contain no-repeat;
+  mask: url("../assets/icons/logo-eclair.svg") center / contain no-repeat;
 }
 
 .site-menu-close {
@@ -485,24 +506,39 @@ header > img {
   top: var(--spacing-20);
   right: var(--spacing-20);
   padding: var(--spacing-12);
-  border: 1px solid var(--color-text-text-inverse);
+  border: 0;
   color: var(--color-text-text-inverse);
   background: transparent;
   font: inherit;
   cursor: pointer;
 }
 
+.site-menu-close-icon {
+  display: block;
+  width: 1.5rem;
+  height: 1.5rem;
+  background-color: var(--color-background);
+  -webkit-mask: url("../assets/icons/fermer.svg") center / contain no-repeat;
+  mask: url("../assets/icons/fermer.svg") center / contain no-repeat;
+}
+
 .site-menu a {
+  align-self: flex-start;
   margin-left: var(--spacing-20);
+  margin-right: var(--spacing-12);
   padding: var(--spacing-12);
   color: var(--color-text-text-inverse);
-  font-size: var(--font-size-heading-3);
-  text-align: center;
+  font-family: var(--font-size-family-primary);
+  font-size: var(--font-size-heading-2);
+  font-weight: 800;
+  text-align: left;
   text-decoration: none;
 }
 
 .site-menu a:hover {
   color: var(--color-secondary);
+  text-decoration: underline;
+  text-underline-offset: var(--spacing-4);
 }
 
 .site-menu::backdrop {
