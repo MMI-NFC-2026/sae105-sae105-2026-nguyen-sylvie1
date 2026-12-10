@@ -225,6 +225,19 @@ body {
   height: 1.5rem;
 }
 
+.artist-event-details {
+  display: grid;
+  gap: var(--spacing-8);
+  margin: var(--spacing-20);
+  padding: var(--spacing-20);
+  color: var(--color-text-primary);
+  background-color: var(--color-surface-primary);
+}
+
+.artist-event-details > p {
+  margin: 0;
+}
+
 .program-button {
   border: 2px solid var(--color-border);
   padding: var(--spacing-12) var(--spacing-20);
