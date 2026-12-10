@@ -188,31 +188,25 @@ body {
   padding: var(--spacing-24) var(--spacing-20);
   color: #ffffff;
   background:
-    linear-gradient(90deg, var(--color-overlay-3), var(--color-overlay-1)),
+    linear-gradient(var(--color-overlay-1), var(--color-overlay-1)),
     url("../medias/accroche.jpg") center / cover no-repeat;
 }
 
 .artist-hero {
   position: relative;
   overflow: hidden;
-  background: none;
 }
 
-.artist-hero::before {
-  position: absolute;
-  z-index: 1;
-  inset: 0;
-  background: linear-gradient(90deg, var(--color-overlay-3), var(--color-overlay-1));
-  content: "";
+.artist-hero-abeilles {
+  background:
+    linear-gradient(var(--color-overlay-1), var(--color-overlay-1)),
+    url("../medias/item-1-les-abeilles-electriques.jpg") center / cover no-repeat;
 }
 
-.artist-hero-image {
-  position: absolute;
-  z-index: 0;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
+.artist-hero-nila {
+  background:
+    linear-gradient(var(--color-overlay-1), var(--color-overlay-1)),
+    url("../medias/item-2-nila.jpg") center / cover no-repeat;
 }
 
 .hero-content {
@@ -225,7 +219,6 @@ body {
 
 .artist-hero .hero-content {
   position: relative;
-  z-index: 2;
 }
 
 .hero-content > p,
@@ -270,6 +263,11 @@ body {
 .concert-list {
   display: grid;
   gap: var(--spacing-20);
+}
+
+.concert-list > a {
+  color: inherit;
+  text-decoration: none;
 }
 
 .concert-list + form {
