@@ -8,8 +8,8 @@
 </head>
 <body>
     <header>
-        <img src="assets/icons/logo-eclair.svg" alt="Logo de l'entreprise">
-        <p>haut tension</p>
+        <span class="header-logo" aria-hidden="true"></span>
+        <p>Haut Tension</p>
         <button class="site-menu-trigger" type="button" popovertarget="site-menu-panel" aria-label="Ouvrir le menu de navigation">
             <img src="assets/icons/menu.svg" alt="">
         </button>
@@ -27,7 +27,7 @@
             <a href="contact.html">Contact</a>
         </nav>
     </header>
-    <p>Accueil / Contact</p>
+    <p class="text-small-regular">Accueil / Contact</p>
     <main>
       <h1>Contact</h1>
       <p>Une question sur un concert, une proposition d’artiste, une envie de devenir bénévole ? Écrivez-nous. Pour les billets, passez par la billetterie.</p>
@@ -38,7 +38,7 @@
           <div>
             <label for="email">Courriel</label>
             <input type="email" id="email" name="email" autocomplete="email" required>
-            <p>Pour vous répondre — jamais transmis.</p>
+            <p class="text-small-regular">Pour vous répondre — jamais transmis.</p>
           </div>
           <div>
             <label for="telephone">Téléphone</label>
@@ -46,7 +46,7 @@
           </div>
           <div>
             <label for="objet">Objet</label>
-            <select id="objet" name="objet" required>
+            <select id="objet" name="objet" class="text-small-regular" required>
             <option value="" selected disabled>Choisissez un objet</option>
             <option value="Billetterie">Billetterie</option>
             <option value="Devenir bénévole">Devenir bénévole</option>

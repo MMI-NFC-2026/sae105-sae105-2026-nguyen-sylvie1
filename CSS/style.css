@@ -81,6 +81,14 @@ body {
   font-size: var(--font-size-body);
 }
 
+.text-small-regular,
+.text-small-regular option {
+  color: var(--color-text-secondary);
+  font-family: var(--font-size-family-secondary);
+  font-size: var(--font-size-small);
+  font-weight: 400;
+}
+
 .hero {
   display: flex;
   align-items: center;
@@ -238,6 +246,47 @@ body {
   margin: 0;
 }
 
+.artist-event-label {
+  color: var(--color-text-secondary);
+  font-family: var(--font-size-family-secondary);
+  font-size: var(--font-size-body-2);
+  font-weight: 700;
+}
+
+.artist-event-value {
+  color: var(--color-text-primary);
+  font-family: var(--font-size-family-secondary);
+  font-size: var(--font-size-body);
+  font-weight: 700;
+}
+
+.feature-check-icon {
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  vertical-align: middle;
+  background-color: var(--color-tertiary);
+  -webkit-mask: url("../assets/icons/coche.svg") center / contain no-repeat;
+  mask: url("../assets/icons/coche.svg") center / contain no-repeat;
+}
+
+.feature-list {
+  padding-left: 0;
+  list-style: none;
+}
+
+.artist-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--spacing-16);
+}
+
+.artist-gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 .program-button {
   border: 2px solid var(--color-border);
   padding: var(--spacing-12) var(--spacing-20);
@@ -321,10 +370,16 @@ body {
 
 .artist-quote blockquote {
   margin: 0;
+  font-family: var(--font-size-family-primary);
+  font-size: var(--font-size-heading-3);
+  font-weight: 600;
 }
 
 .artist-quote figcaption {
   color: var(--color-surface-inverse);
+  font-family: var(--font-size-family-secondary);
+  font-size: var(--font-size-caption);
+  font-weight: 700;
 }
 
 .footer-contact {
@@ -431,6 +486,12 @@ footer h3 {
   cursor: pointer;
 }
 
+.artist-event-reservation {
+  font-family: var(--font-size-family-secondary);
+  font-size: var(--font-size-body);
+  font-weight: 700;
+}
+
 .action-button img {
   width: 1.5rem;
   height: 1.5rem;
@@ -444,9 +505,20 @@ header {
   position: relative;
 }
 
-header > img {
+header > .header-logo {
+  display: block;
   width: 2rem;
   height: 2rem;
+  background-color: var(--color-primary);
+  -webkit-mask: url("../assets/icons/logo-eclair.svg") center / contain no-repeat;
+  mask: url("../assets/icons/logo-eclair.svg") center / contain no-repeat;
+}
+
+header > p {
+  margin: 0;
+  font-family: var(--font-size-family-primary);
+  font-size: var(--font-size-heading-4);
+  font-weight: 600;
 }
 
 .site-menu-trigger {
@@ -582,4 +654,5 @@ h4 {
   font-family: var(--font-size-family-primary);
   font-size: var(--font-size-heading-4);
   color: var(--color-text-primary);
+  font-weight: 600;
 }

@@ -8,8 +8,8 @@
 </head>
 <body>
     <header>
-        <img src="assets/icons/logo-eclair.svg" alt="Logo de l'entreprise">
-        <p>haut tension</p>
+        <span class="header-logo" aria-hidden="true"></span>
+        <p>Haut Tension</p>
         <button class="site-menu-trigger" type="button" popovertarget="site-menu-panel" aria-label="Ouvrir le menu de navigation">
             <img src="assets/icons/menu.svg" alt="">
         </button>
@@ -27,7 +27,7 @@
             <a href="contact.html">Contact</a>
         </nav>
     </header>
-    <p>Accueil / La programmation / Les Abeilles Électriques</p>
+    <p class="text-small-regular">Accueil / La programmation / Les Abeilles Électriques</p>
     <section class="hero artist-hero" aria-labelledby="abeilles-title">
         <img class="artist-hero-image" src="medias/item-1-les-abeilles-electriques.jpg" alt="les abeilles electriques">
         <div class="hero-content">
@@ -36,45 +36,55 @@
             <p>Quatre musiciennes de Besançon, des guitares saturées et des refrains qu’on chante dès le deuxième couplet. Leur premier album, Essaim, sort ce printemps.</p>
         </div>
     </section>
-    <p>Les Abeilles Électriques en répétition, dans la salle du Club.</p>
+    <p class="text-small-regular">Les Abeilles Électriques en répétition, dans la salle du Club.</p>
     <div class="artist-event-details">
-        <p>Date</p>
-        <time datetime="2027-01-15">vendredi 15 janvier 2027</time>
-        <p>Ouverture des portes</p>
-        <p><time datetime="2027-01-15T19:30">19 h 30,</time> concert à <time datetime="2027-01-15T20:00">20 h 30</time></p>
-        <p>Style</p>
-        <p>rock</p>
-        <p>Placement</p>
-        <p>debout,grande salle</p>
+        <p class="artist-event-label">DATE</p>
+        <time class="artist-event-value" datetime="2027-01-15">vendredi 15 janvier 2027</time>
+        <p class="artist-event-label">OUVERTURE DES PORTES</p>
+        <p class="artist-event-value"><time datetime="2027-01-15T19:30">19 h 30,</time> concert à <time datetime="2027-01-15T20:30">20 h 30</time></p>
+        <p class="artist-event-label">STYLE</p>
+        <p class="artist-event-value">rock</p>
+        <p class="artist-event-label">TARIF</p>
+        <p class="artist-event-value">18 €, réduit 14 €</p>
+        <p class="artist-event-label">PLACEMENTS</p>
+        <p class="artist-event-value">debout, grande salle</p>
     </div>
-    <a class="action-button" href="contact.html">
+    <a class="action-button artist-event-reservation" href="contact.html">
         Réserver une place
         <img src="assets/icons/fleche.svg" alt="" aria-hidden="true">
     </a>
-    <h2>Ce qui vous attend</h2>
-    <ul>
-        <li><img src="../assets/icons/coche.svg" alt="" aria-hidden="true"> En première partie, Les Vipères, groupe punk de la vallée</li>
-        <li><img src="../assets/icons/coche.svg" alt="" aria-hidden="true"> Un concert d’une heure et demie, rappel compris</li>
-        <li><img src="../assets/icons/coche.svg" alt="" aria-hidden="true"> Le bar ouvert dès l’ouverture des portes</li>
-        <li><img src="../assets/icons/coche.svg" alt="" aria-hidden="true"> Vinyles et t-shirts du groupe à la sortie</li>
-    </ul>
+    <div class="feature-section">
+        <h2>Ce qui vous attend</h2>
+        <ul class="feature-list">
+            <li><span class="feature-check-icon" aria-hidden="true"></span> En première partie, Les Vipères, groupe punk de la vallée</li>
+            <li><span class="feature-check-icon" aria-hidden="true"></span> Un concert d’une heure et demie, rappel compris</li>
+            <li><span class="feature-check-icon" aria-hidden="true"></span> Le bar ouvert dès l’ouverture des portes</li>
+            <li><span class="feature-check-icon" aria-hidden="true"></span> Vinyles et t-shirts du groupe à la sortie</li>
+        </ul>
+    </div>
     <h3>Accessibilité</h3>
     <p>La grande salle est accessible en fauteuil, avec une plateforme surélevée près de la régie. Signalez-vous à la billetterie : une place vous est réservée, avec votre accompagnant.</p>
     <h2>En images</h2>
-    <img src="../medias/fiche-1-galerie-1.jpg" alt="Image 1">
-    <img src="../medias/fiche-1-galerie-2.jpg" alt="Image 2">
+    <div class="artist-gallery">
+        <img src="../medias/fiche-1-galerie-1.jpg" alt="Image 1">
+        <img src="../medias/fiche-1-galerie-2.jpg" alt="Image 2">
+    </div>
     <h2>Un autre concert?</h2>
-     <div class="concert" data-style="electro" data-month="janvier">
-        <a href="nila.html">
-            <img src="../medias/item-2-nila.jpg" alt="Nila">
-            <p class="genre-tag"><strong>Electro</strong></p>
-            <p>Nila</p>
-        </a>
-        <img src="../assets/icons/calendrier.svg" alt="Horloge">
-        <time datetime="2027-01-16">Sam. 16 janv. · 22 h</time>
-        <div class="concert-venue">
-            <img src="assets/icons/lieu.svg" alt="">
-            <p>Grande salle · 15€</p>
+    <div class="concert" data-style="electro" data-month="janvier">
+        <div class="concert-details">
+            <a href="nila.html">
+                <img src="medias/item-2-nila.jpg" alt="Nila">
+                <p class="genre-tag"><strong>Electro</strong></p>
+                <p>Nila</p>
+            </a>
+            <div class="concert-date">
+                <img src="assets/icons/calendrier.svg" alt="">
+                <time datetime="2027-01-16">Sam. 16 janv. · 22 h</time>
+            </div>
+            <div class="concert-venue">
+                <img src="assets/icons/lieu.svg" alt="">
+                <p>Grande salle · 15€</p>
+            </div>
         </div>
     </div>
 
