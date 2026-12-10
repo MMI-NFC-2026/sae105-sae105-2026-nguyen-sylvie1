@@ -89,6 +89,97 @@ body {
   font-weight: 400;
 }
 
+.contact-form {
+  display: grid;
+  gap: var(--spacing-16);
+}
+
+.contact-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-8);
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  border: 1.5px solid var(--color-border);
+  background-color: var(--color-background);
+}
+
+.contact-field input,
+.contact-field select,
+.contact-field textarea {
+  box-sizing: border-box;
+  width: 288px;
+  height: 48px;
+}
+
+.contact-field textarea {
+  height: 132px;
+}
+
+.contact-field select {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-image: none;
+}
+
+.contact-field select::-ms-expand {
+  display: none;
+}
+
+.contact-form > .action-button {
+  justify-self: start;
+}
+
+.contact-consent {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--spacing-8);
+}
+
+.contact-consent input[type="checkbox"] {
+  position: relative;
+  box-sizing: border-box;
+  appearance: none;
+  -webkit-appearance: none;
+  width: 24px;
+  height: 24px;
+  flex: 0 0 24px;
+  margin: 0;
+  border: 1.5px solid var(--color-border);
+  background-color: var(--color-surface-secondary);
+}
+
+.contact-consent input[type="checkbox"]:checked::after {
+  position: absolute;
+  top: 4px;
+  left: 7px;
+  width: 6px;
+  height: 10px;
+  border-right: 2px solid var(--color-border);
+  border-bottom: 2px solid var(--color-border);
+  content: "";
+  transform: rotate(45deg);
+}
+
+.contact-info-item {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-8);
+}
+
+.contact-info-item img {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.contact-info-item p {
+  margin: 0;
+}
+
 .hero {
   display: flex;
   align-items: center;
@@ -273,6 +364,26 @@ body {
 .feature-list {
   padding-left: 0;
   list-style: none;
+}
+
+.partner-list {
+  display: grid;
+  gap: var(--spacing-20);
+  padding-left: 0;
+  list-style: none;
+}
+
+.partner-list li {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: var(--spacing-20);
+}
+
+.partner-list img {
+  display: block;
+  max-width: 100%;
+  height: auto;
 }
 
 .artist-gallery {
