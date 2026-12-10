@@ -29,11 +29,11 @@
     <section class="hero" aria-labelledby="hero-title">
         <div class="hero-content">
             <strong class="hero-label">Salle de musiques actuelles</strong>
-            <h1 id="hero-title">Du son, de la sueur, et la scène à deux mètres.</h1>
-            <p>Dans une ancienne centrale électrique, une salle de 400 places qui accueille chaque saison 60 concerts, des groupes de la région aux tournées européennes.</p>
+            <h1 id="hero-title"><strong>Du son, de la sueur, et la scène à deux mètres.</strong></h1>
+            <p><strong>Dans une ancienne centrale électrique, une salle de 400 places qui accueille chaque saison 60 concerts, des groupes de la région aux tournées européennes.</strong></p>
             <form action="concerts.html">
                 <button class="action-button" type="submit">
-                    Voir la programmation
+                    <strong>Voir la programmation</strong>
                     <img src="assets/icons/fleche.svg" alt="">
                 </button>
             </form>
@@ -73,15 +73,15 @@
     </div>
 
     <form action="../concerts.html">
-    <button type="submit">
-        Toute la programmation
-        <img src="../assets/icons/fleche.svg" alt="Flèche vers la droite">
-    </button>
-</form>
+        <button class="program-button" type="submit">
+            <strong>Toute la programmation</strong>
+            <span class="program-button-arrow" aria-hidden="true"></span>
+        </button>
+    </form>
 
 <div>
     <h2>Un soir de concert</h2>
-<ol>
+<ol class="concert-steps">
   <li>
     <strong>Vous prenez votre billet</strong>
     <p>À la billetterie ou sur place, si des places restent disponibles.</p>
@@ -96,8 +96,12 @@
   </li>
 </ol>
 </div>  
-<p>« J’ai joué ici pour la première fois au tremplin, à dix-sept ans. Cinq ans plus tard, je reviens en tête d’affiche. »</p>
-<p>Nila, artiste électro</p>
+<figure class="artist-quote">
+    <blockquote>
+        <p>« J’ai joué ici pour la première fois au tremplin, à dix-sept ans. Cinq ans plus tard, je reviens en tête d’affiche. »</p>
+    </blockquote>
+    <figcaption>Nila, artiste électro</figcaption>
+</figure>
 <h2>Devenir bénévole</h2>
 <p>Accueil, bar, loges, affichage : 80 bénévoles font vivre la salle. En échange, vous assistez aux concerts, et vous découvrez l’envers du décor.</p>
 <form action="../contact.html">

@@ -145,6 +145,10 @@ body {
   gap: var(--spacing-20);
 }
 
+.concert-list + form {
+  margin-top: var(--spacing-20);
+}
+
 .concert-details {
   display: grid;
   justify-items: start;
@@ -153,11 +157,28 @@ body {
   border: 1px solid var(--color-border);
 }
 
+.concert {
+  margin-bottom: var(--spacing-20);
+}
+
+.concert-details > a {
+  display: grid;
+  justify-items: start;
+  gap: var(--spacing-8);
+  color: inherit;
+  text-decoration: none;
+}
+
 .concert-details > p {
   margin: 0;
 }
 
-.concert-details > img {
+.concert-details > a > p {
+  margin: 0;
+}
+
+.concert-details > img,
+.concert-details > a > img {
   display: block;
   width: 318px;
   height: 176px;
@@ -174,6 +195,95 @@ body {
 .concert-date img {
   width: 1.5rem;
   height: 1.5rem;
+}
+
+.program-button {
+  border: 2px solid var(--color-border);
+  padding: var(--spacing-12) var(--spacing-20);
+  color: var(--color-text-primary);
+  background-color: var(--color-surface-secondary);
+  font: inherit;
+  font-size: var(--font-size-body);
+}
+
+.program-button-arrow {
+  display: inline-block;
+  width: 1.5rem;
+  height: 1.5rem;
+  vertical-align: middle;
+  background-color: var(--color-text-primary);
+  -webkit-mask: url("../assets/icons/fleche.svg") center / contain no-repeat;
+  mask: url("../assets/icons/fleche.svg") center / contain no-repeat;
+}
+
+#filtres-concerts {
+  padding: var(--spacing-20);
+  background-color: var(--color-surface-primary);
+}
+
+#filtres-concerts label {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-8);
+  width: fit-content;
+}
+
+#filtres-concerts select {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-image: none;
+}
+
+#filtres-concerts select::-ms-expand {
+  display: none;
+}
+
+#filtres-concerts label {
+  margin-bottom: var(--spacing-4);
+}
+
+#filtres-concerts select {
+  display: block;
+  box-sizing: border-box;
+  height: 48px;
+  width: 288px;
+  margin-bottom: var(--spacing-12);
+}
+
+.concert-steps > li::marker {
+  content: counter(list-item) " ";
+  color: var(--color-primary);
+  font-family: var(--font-size-family-primary);
+  font-size: var(--font-size-heading-3);
+  font-weight: 800;
+}
+
+.concert-steps strong {
+  font-family: var(--font-size-family-primary);
+  font-size: var(--font-size-heading-4);
+  font-weight: 600;
+}
+
+.concert-steps li > p {
+  font-family: var(--font-size-family-secondary);
+  font-size: var(--font-size-body);
+  font-weight: 400;
+}
+
+.artist-quote {
+  margin-inline: var(--spacing-20);
+  padding: var(--spacing-20);
+  color: var(--color-text-text-inverse);
+  background-color: var(--color-background-2);
+}
+
+.artist-quote blockquote {
+  margin: 0;
+}
+
+.artist-quote figcaption {
+  color: var(--color-surface-inverse);
 }
 
 .footer-contact {
