@@ -1,18 +1,31 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Concerts</title>
+    <link rel="stylesheet" href="CSS/style.css">
 </head>
 <body>
     <header>
-        <img src="../assets/icons/logo-eclair.svg" alt="Logo de l'entreprise">
+        <img src="assets/icons/logo-eclair.svg" alt="Logo de l'entreprise">
         <p>haut tension</p>
-        <button type="submit">
-        <img src="../assets/icons/menu.svg" alt="humberger menu">
-    </button>
+        <details class="site-menu">
+            <summary aria-label="Ouvrir le menu de navigation">
+                <img src="assets/icons/menu.svg" alt="">
+            </summary>
+            <nav aria-label="Navigation principale">
+                <a href="index.html">Accueil</a>
+                <a href="concerts.html">Concerts</a>
+                <a href="la-salle.html">La salle</a>
+                <a href="les-abeilles-electriques.html">Les Abeilles Électriques</a>
+                <a href="nila.html">Nila</a>
+                <a href="contact.html">Contact</a>
+                <a href="mentions-legales.html">Mentions légales</a>
+            </nav>
+        </details>
     </header>
+    <p>Accueil / La programmation</p>
     <h1>La programmation</h1>
     <p>Grande salle : 400 places debout. Club : 120 places, en partie assises. Tarif réduit pour les moins de 25 ans, les demandeurs d’emploi et les adhérents.</p>
     <form id="filtres-concerts">
@@ -33,69 +46,81 @@
             <option value="janvier">Janvier</option>
             <option value="fevrier">Février</option>
         </select>
-        <button type="submit">
+        <button class="action-button" type="submit">
             Filtrer
-        <img src="../assets/icons/fleche.svg" alt="fleche vers la droite">
+        <img src="assets/icons/fleche.svg" alt="">
         </button>
     </form>
     <p id="nombre-concerts" aria-live="polite">6 concerts en janvier et février</p>
     <div class="concert" data-style="rock" data-month="janvier">
         <a href="les-abeilles-electriques.html">
             <img src="../medias/item-1-les-abeilles-electriques.jpg" alt="Les Abeilles Electriques">
-            <p>Rock</p>
+            <p class="genre-tag"><strong>Rock</strong></p>
             <p>Les Abeilles Electriques</p>
         </a>
         <img src="../assets/icons/calendrier.svg" alt="Horloge">
         <time datetime="2027-01-15">Ven. 15 janv. · 20 h 30</time>
-        <img src="../assets/icons/lieu.svg" alt="lieu">
-        <p>Grande salle · 18 €</p>
+        <div class="concert-venue">
+            <img src="assets/icons/lieu.svg" alt="">
+            <p>Grande salle · 18 €</p>
+        </div>
     </div>
     <div class="concert" data-style="electro" data-month="janvier">
         <a href="nila.html">
             <img src="../medias/item-2-nila.jpg" alt="Nila">
-            <p>Electro</p>
+            <p class="genre-tag"><strong>Electro</strong></p>
             <p>Nila</p>
         </a>
         <img src="../assets/icons/calendrier.svg" alt="Horloge">
         <time datetime="2027-01-16">Sam. 16 janv. · 22 h</time>
-        <img src="../assets/icons/lieu.svg" alt="lieu">
-        <p>Grande salle · 15€</p>
+        <div class="concert-venue">
+            <img src="assets/icons/lieu.svg" alt="">
+            <p>Grande salle · 15€</p>
+        </div>
     </div>
         <div class="concert" data-style="jazz" data-month="janvier">
         <img src="../medias/item-3-kassim-et-la-Fanfare-du-Nord.jpg" alt="Kassim">
-        <p>Jazz</p>
+        <p class="genre-tag"><strong>Jazz</strong></p>
         <p>Kassim et la Fanfare du Nord</p>
         <img src="../assets/icons/calendrier.svg" alt="Horloge">
         <time datetime="2027-01-15">Jeu. 21 janv. · 20 h</time>
-        <img src="../assets/icons/lieu.svg" alt="lieu">
-        <p>Club · 12 €</p>
+        <div class="concert-venue">
+            <img src="assets/icons/lieu.svg" alt="">
+            <p>Club · 12 €</p>
+        </div>
     </div>
      <div class="concert" data-style="rencontre" data-month="janvier">
         <img src="../medias/item-4-tremplin-jeunes-talents.jpg" alt="Tremplin jeunes talents">
-        <p>Rencontre</p>
+        <p class="genre-tag"><strong>Rencontre</strong></p>
         <p>Tremplin jeunes talents</p>
         <img src="../assets/icons/calendrier.svg" alt="Horloge">
         <time datetime="2027-01-23">Sam. 23 janv. · 19 h</time>
-        <img src="../assets/icons/lieu.svg" alt="lieu">
-        <p>Grande salle · gratuit</p>
+        <div class="concert-venue">
+            <img src="assets/icons/lieu.svg" alt="">
+            <p>Grande salle · gratuit</p>
+        </div>
     </div>
       <div class="concert" data-style="chanson" data-month="janvier">
         <img src="../medias/item-5-mira-loup.jpg" alt="Mira-loup">
-        <p>Chanson</p>
+        <p class="genre-tag"><strong>Chanson</strong></p>
         <p>Mira loup</p>
         <img src="../assets/icons/calendrier.svg" alt="Horloge">
         <time datetime="2027-01-29">Ven. 29 janv. · 20 h 30</time>
-        <img src="../assets/icons/lieu.svg" alt="lieu">
-        <p>Club · 14 €</p>
+        <div class="concert-venue">
+            <img src="assets/icons/lieu.svg" alt="">
+            <p>Club · 14 €</p>
+        </div>
     </div>
     <div class="concert" data-style="rap" data-month="fevrier">
         <img src="../medias/item-6-bruit-blanc.jpg" alt="Bruit Blanc">
-        <p>Rap</p>
+        <p class="genre-tag"><strong>Rap</strong></p>
         <p>Bruit Blanc</p>
         <img src="../assets/icons/calendrier.svg" alt="Horloge">
         <time datetime="2027-02-06">Sam. 6 févr. · 21h</time>
-        <img src="../assets/icons/lieu.svg" alt="lieu">
-        <p>Grande salle · 20 €</p>
+        <div class="concert-venue">
+            <img src="assets/icons/lieu.svg" alt="">
+            <p>Grande salle · 20 €</p>
+        </div>
     </div>
     <script>
         const formulaireFiltres = document.querySelector("#filtres-concerts");
@@ -127,17 +152,25 @@
         });
     </script>
     <footer>
-        <img src="../assets/icons/logo-eclair.svg" alt="Logo de l'entreprise">
-        <h1>haut tension</h1>
+        <div class="footer-brand">
+            <span class="footer-icon footer-icon-logo" aria-hidden="true"></span>
+            <h1>haut tension</h1>
+        </div>
         <p>Salle de musiques actuelles</p>
         <p>3 rue de la Centrale, 25700 Valentigney</p>
         <p>billetterie du mardi au vendredi, 14 h – 18 h · les soirs de concert dès l’ouverture des portes</p>
-        <p>billetterie@haute-tension.fr</p>
-        <p>03 51 01 00 55</p>
+        <div class="footer-contact">
+            <span class="footer-icon footer-icon-email" aria-hidden="true"></span>
+            <p>billetterie@haute-tension.fr</p>
+        </div>
+        <div class="footer-contact">
+            <span class="footer-icon footer-icon-phone" aria-hidden="true"></span>
+            <p>03 51 01 00 55</p>
+        </div>
         <a href="../concerts.html">Programme</a><br>
         <a href="../contact.html">Contact</a><br>
         <a href="../la-salle.html">La Salle</a><br>
         <a href="../mentions-legales.html">Mentions légales</a><br>
-        <p>© 2027 Haute Tension — association loi 1901</p>
+        <p class="footer-copyright">© 2027 Haute Tension — association loi 1901</p>
 </body>
 </html>

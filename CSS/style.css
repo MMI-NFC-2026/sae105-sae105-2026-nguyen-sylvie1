@@ -21,6 +21,7 @@
   --color-text-text-inverse: #ffffff;
   /* number */
   --radius-none: 0rem;
+  --spacing-4: 0.25rem;
   --spacing-8: 0.5rem;
   --spacing-12: 0.75rem;
   --spacing-16: 1rem;
@@ -32,18 +33,28 @@
   --font-size-small: 14px;
   --font-size-body: 16px;
   --font-size-caption: 16px;
-  --font-size-heading-3: 20px;
+  --font-size-heading-4: 20px;
+  --font-size-heading-3: 28px;
   --font-size-heading-2: 40px;
   --font-size-heading-1: 50px;
-  --font-size-family-primary: Barlow Condensed;
-  --font-size-family-secondary: Barlow;
+  --font-size-family-primary: "Barlow Condensed", sans-serif;
+  --font-size-family-secondary: "Barlow", sans-serif;
 }
+
 
 @font-face {
   font-family: "Barlow";
   src: url("../assets/fonts/Barlow-regular.woff2") format("woff2");
   font-style: normal;
   font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Barlow";
+  src: url("../assets/fonts/Barlow-bold.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 700;
   font-display: swap;
 }
 
@@ -55,11 +66,284 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: "Barlow Condensed";
+  src: url("../assets/fonts/Barlow-Condensed-semibold.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}
+
 body {
   font-family: var(--font-size-family-secondary), sans-serif;
   color: var(--color-text-primary);
-  background-color: var(--color-surface-primary);
+  background-color: var(--color-background);
   font-size: var(--font-size-body);
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  min-height: clamp(24rem, 65vw, 42rem);
+  padding: var(--spacing-24) var(--spacing-20);
+  color: #ffffff;
+  background:
+    linear-gradient(90deg, var(--color-overlay-3), var(--color-overlay-1)),
+    url("../medias/accroche.jpg") center / cover no-repeat;
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-16);
+  width: 100%;
+  max-width: 46rem;
+}
+
+.hero-content > p,
+.hero-content h1,
+.hero-content form {
+  margin: 0;
+}
+
+.hero-label {
+  display: inline-block;
+  padding: var(--spacing-4) var(--spacing-12);
+  color: var(--color-text-primary);
+  background-color: var(--color-surface-inverse);
+}
+
+.genre-tag {
+  display: inline-block;
+  margin: var(--spacing-4) var(--spacing-12);
+  padding: var(--spacing-4) var(--spacing-12);
+  color: var(--color-text-primary);
+  background-color: var(--color-surface-inverse);
+  font-family: var(--font-size-family-secondary);
+  font-size: var(--font-size-body-2);
+  font-weight: 700;
+}
+
+.concert-venue {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-8);
+}
+
+.concert-venue img {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.concert-venue p {
+  margin: 0;
+}
+
+.concert-list {
+  display: grid;
+  gap: var(--spacing-20);
+}
+
+.concert-details {
+  display: grid;
+  justify-items: start;
+  gap: var(--spacing-8);
+  padding: var(--spacing-16);
+  border: 1px solid var(--color-border);
+}
+
+.concert-details > p {
+  margin: 0;
+}
+
+.concert-details > img {
+  display: block;
+  width: 318px;
+  height: 176px;
+  max-width: 100%;
+  object-fit: cover;
+}
+
+.concert-date {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-8);
+}
+
+.concert-date img {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.footer-contact {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-8);
+}
+
+.footer-icon {
+  display: block;
+  flex: 0 0 auto;
+  width: 1.5rem;
+  height: 1.5rem;
+  background-color: var(--color-secondary);
+  -webkit-mask-position: center;
+  mask-position: center;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-size: contain;
+  mask-size: contain;
+}
+
+.footer-icon-logo {
+  width: 2rem;
+  height: 2rem;
+  -webkit-mask-image: url("../assets/icons/logo-eclair.svg");
+  mask-image: url("../assets/icons/logo-eclair.svg");
+}
+
+.footer-icon-email {
+  -webkit-mask-image: url("../assets/icons/courriel.svg");
+  mask-image: url("../assets/icons/courriel.svg");
+}
+
+.footer-icon-phone {
+  -webkit-mask-image: url("../assets/icons/telephone.svg");
+  mask-image: url("../assets/icons/telephone.svg");
+}
+
+footer {
+  padding: var(--spacing-24);
+  color: var(--color-text-text-inverse);
+  background-color: var(--color-background-2);
+  font-family: var(--font-size-family-secondary);
+  font-size: var(--font-size-body);
+  font-weight: 400;
+}
+
+footer a,
+footer h1,
+footer h2,
+footer h3 {
+  color: var(--color-text-text-inverse);
+}
+
+footer h1,
+footer h2,
+footer h3 {
+  font-family: var(--font-size-family-primary);
+  font-size: var(--font-size-heading-3);
+  font-weight: 600;
+}
+
+.footer-copyright {
+  color: var(--color-secondary);
+}
+
+.footer-contact p {
+  margin: 0;
+}
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-12);
+}
+
+.footer-brand h1,
+.footer-brand h3 {
+  margin: 0;
+}
+
+.hero h1 {
+  max-width: 14ch;
+  color: #ffffff;
+}
+
+.hero form {
+  display: flex;
+  justify-content: flex-start;
+  margin: 0 0 var(--spacing-32);
+}
+
+.action-button {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-8);
+  padding: var(--spacing-12) var(--spacing-16);
+  border: 0;
+  color: var(--color-text-text-inverse);
+  background-color: var(--accent-primary);
+  font: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.action-button img {
+  width: 1.5rem;
+  height: 1.5rem;
+  filter: brightness(0) invert(1);
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-12);
+  position: relative;
+}
+
+header > img {
+  width: 2rem;
+  height: 2rem;
+}
+
+.site-menu {
+  margin-left: auto;
+}
+
+.site-menu summary {
+  list-style: none;
+  cursor: pointer;
+  padding: var(--spacing-8);
+}
+
+.site-menu summary::-webkit-details-marker {
+  display: none;
+}
+
+.site-menu summary img {
+  display: block;
+  width: 2rem;
+  height: 2rem;
+}
+
+.site-menu summary:focus-visible,
+.site-menu nav a:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 3px;
+}
+
+.site-menu nav {
+  position: absolute;
+  z-index: 1;
+  top: 100%;
+  right: 0;
+  display: grid;
+  min-width: 13rem;
+  padding: var(--spacing-8);
+  background-color: var(--color-background);
+  box-shadow: 0 4px 12px var(--color-overlay-2);
+}
+
+.site-menu nav a {
+  padding: var(--spacing-12);
+  color: var(--color-text-primary);
+  text-decoration: none;
+}
+
+.site-menu nav a:hover {
+  background-color: var(--color-surface-tertiary);
 }
 
 h1 {
@@ -79,5 +363,11 @@ h2 {
 h3 {
   font-family: var(--font-size-family-primary);
   font-size: var(--font-size-heading-3);
+  color: var(--color-text-primary);
+}
+
+h4 {
+  font-family: var(--font-size-family-primary);
+  font-size: var(--font-size-heading-4);
   color: var(--color-text-primary);
 }

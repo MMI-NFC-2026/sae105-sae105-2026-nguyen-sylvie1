@@ -1,18 +1,31 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mentions Légales</title>
+    <link rel="stylesheet" href="CSS/style.css">
 </head>
 <body>
     <header>
-        <img src="../assets/icons/logo-eclair.svg" alt="Logo de l'entreprise">
+        <img src="assets/icons/logo-eclair.svg" alt="Logo de l'entreprise">
         <p>haut tension</p>
-        <button type="submit">
-        <img src="../assets/icons/menu.svg" alt="humberger menu">
-    </button>
+        <details class="site-menu">
+            <summary aria-label="Ouvrir le menu de navigation">
+                <img src="assets/icons/menu.svg" alt="">
+            </summary>
+            <nav aria-label="Navigation principale">
+                <a href="index.html">Accueil</a>
+                <a href="concerts.html">Concerts</a>
+                <a href="la-salle.html">La salle</a>
+                <a href="les-abeilles-electriques.html">Les Abeilles Électriques</a>
+                <a href="nila.html">Nila</a>
+                <a href="contact.html">Contact</a>
+                <a href="mentions-legales.html">Mentions légales</a>
+            </nav>
+        </details>
     </header>
+    <p>Accueil / Mentions légales</p>
     <h1>Mentions légales</h1>
     <h2>Éditeur du site</h2>
     <p>Association Haute Tension, loi 1901, 3 rue de la Centrale, 25700 Valentigney. Directrice de la publication : Sandrine Marchal.</p>
@@ -23,17 +36,25 @@
     <h2>Crédits</h2>
     <p>Site réalisé par Sylvie Nguyen, étudiante en BUT MMI, dans le cadre d’une SAÉ — client fictif. Photographies :  CHRSNDRSN, Ning Zhang, Marcela Laskoski,  Chris Bair, Tijs van Leur,  Markus Spiske,  Chase Fade, Dan Gold,  Abigail Lynn, Yvette de Wit, Romina veliz. Unsplash. Vidéo :Israyosoy S. Pexels. Polices :Barlow/Barlow Condensed. Jeremy tribby. licence libre SIL Open Font License Icônes : Lucide (licence ISC). Logo: IA (chatgpt)</p>
     <footer>
-        <img src="../assets/icons/logo-eclair.svg" alt="Logo de l'entreprise">
-        <h1>haut tension</h1>
+        <div class="footer-brand">
+            <span class="footer-icon footer-icon-logo" aria-hidden="true"></span>
+            <h1>haut tension</h1>
+        </div>
         <p>Salle de musiques actuelles</p>
         <p>3 rue de la Centrale, 25700 Valentigney</p>
         <p>billetterie du mardi au vendredi, 14 h – 18 h · les soirs de concert dès l’ouverture des portes</p>
-        <p>billetterie@haute-tension.fr</p>
-        <p>03 51 01 00 55</p>
+        <div class="footer-contact">
+            <span class="footer-icon footer-icon-email" aria-hidden="true"></span>
+            <p>billetterie@haute-tension.fr</p>
+        </div>
+        <div class="footer-contact">
+            <span class="footer-icon footer-icon-phone" aria-hidden="true"></span>
+            <p>03 51 01 00 55</p>
+        </div>
         <a href="../concerts.html">Programme</a><br>
         <a href="../contact.html">Contact</a><br>
         <a href="../la-salle.html">La Salle</a><br>
         <a href="../mentions-legales.html">Mentions légales</a><br>
-        <p>© 2027 Haute Tension — association loi 1901</p>
+        <p class="footer-copyright">© 2027 Haute Tension — association loi 1901</p>
 </body>
 </html>

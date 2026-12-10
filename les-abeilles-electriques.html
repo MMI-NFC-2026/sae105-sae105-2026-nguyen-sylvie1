@@ -1,20 +1,33 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>les abeilles electriques</title>
+    <link rel="stylesheet" href="CSS/style.css">
 </head>
 <body>
     <header>
-        <img src="../assets/icons/logo-eclair.svg" alt="Logo de l'entreprise">
+        <img src="assets/icons/logo-eclair.svg" alt="Logo de l'entreprise">
         <p>haut tension</p>
-        <button type="submit">
-        <img src="../assets/icons/menu.svg" alt="humberger menu">
-    </button>
+        <details class="site-menu">
+            <summary aria-label="Ouvrir le menu de navigation">
+                <img src="assets/icons/menu.svg" alt="">
+            </summary>
+            <nav aria-label="Navigation principale">
+                <a href="index.html">Accueil</a>
+                <a href="concerts.html">Concerts</a>
+                <a href="la-salle.html">La salle</a>
+                <a href="les-abeilles-electriques.html">Les Abeilles Électriques</a>
+                <a href="nila.html">Nila</a>
+                <a href="contact.html">Contact</a>
+                <a href="mentions-legales.html">Mentions légales</a>
+            </nav>
+        </details>
     </header>
+    <p>Accueil / Les Abeilles Électriques</p>
     <div>
-        <p>Rock</p>
+        <p class="genre-tag"><strong>Rock</strong></p>
         <h1>les abeilles electriques</h1>
         <p>Quatre musiciennes de Besançon, des guitares saturées et des refrains qu’on chante dès le deuxième couplet. Leur premier album, Essaim, sort ce printemps.</p>
         <img src="../medias/item-1-les-abeilles-electriques.jpg" alt="les abeilles electriques">
@@ -26,12 +39,12 @@
         <p>Ouverture des portes</p>
         <time datetime="2027-01-15T19:30">19 h 30,</time> concert à <time datetime="2027-01-15T20:00">20 h 30</time></p>
         <p>Style</p>
-        <p>rock</p>
+        <p class="genre-tag"><strong>rock</strong></p>
         <p>Placement</p>
         <p>debout,grande salle</p>
-        <a href="../contact.html">
+        <a class="action-button" href="contact.html">
             Réserver une place
-            <img src="../assets/icons/fleche.svg" alt="" aria-hidden="true">
+            <img src="assets/icons/fleche.svg" alt="" aria-hidden="true">
         </a>
     </div>
     <h2>Ce qui vous attend</h2>
@@ -50,27 +63,37 @@
      <div class="concert" data-style="electro" data-month="janvier">
         <a href="nila.html">
             <img src="../medias/item-2-nila.jpg" alt="Nila">
-            <p>Electro</p>
+            <p class="genre-tag"><strong>Electro</strong></p>
             <p>Nila</p>
         </a>
         <img src="../assets/icons/calendrier.svg" alt="Horloge">
         <time datetime="2027-01-16">Sam. 16 janv. · 22 h</time>
-        <img src="../assets/icons/lieu.svg" alt="lieu">
-        <p>Grande salle · 15€</p>
+        <div class="concert-venue">
+            <img src="assets/icons/lieu.svg" alt="">
+            <p>Grande salle · 15€</p>
+        </div>
     </div>
 
     <footer>
-        <img src="../assets/icons/logo-eclair.svg" alt="Logo de l'entreprise">
-        <h1>haut tension</h1>
+        <div class="footer-brand">
+            <span class="footer-icon footer-icon-logo" aria-hidden="true"></span>
+            <h1>haut tension</h1>
+        </div>
         <p>Salle de musiques actuelles</p>
         <p>3 rue de la Centrale, 25700 Valentigney</p>
         <p>billetterie du mardi au vendredi, 14 h – 18 h · les soirs de concert dès l’ouverture des portes</p>
-        <p>billetterie@haute-tension.fr</p>
-        <p>03 51 01 00 55</p>
-        <a href="../concerts.html">Programme</a>
-        <a href="../contact.html">Contact</a>
-        <a href="../la-salle.html">La Salle</a>
-        <a href="../mentions-legales.html">Mentions légales</a>
-        <p>© 2027 Haute Tension — association loi 1901</p>
+        <div class="footer-contact">
+            <span class="footer-icon footer-icon-email" aria-hidden="true"></span>
+            <p>billetterie@haute-tension.fr</p>
+        </div>
+        <div class="footer-contact">
+            <span class="footer-icon footer-icon-phone" aria-hidden="true"></span>
+            <p>03 51 01 00 55</p>
+        </div>
+        <a href="../concerts.html">Programme</a><br>
+        <a href="../contact.html">Contact</a><br>
+        <a href="../la-salle.html">La Salle</a><br
+        <a href="../mentions-legales.html">Mentions légales</a><br>
+        <p class="footer-copyright">© 2027 Haute Tension — association loi 1901</p><br>
 </body>
 </html>

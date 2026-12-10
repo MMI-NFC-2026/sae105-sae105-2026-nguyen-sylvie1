@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,43 +8,68 @@
 </head>
 <body>
     <header>
-        <img src="../assets/icons/logo-eclair.svg" alt="Logo de l'entreprise">
+        <img src="assets/icons/logo-eclair.svg" alt="Logo de l'entreprise">
         <p>haut tension</p>
-        <button type="submit">
-        <img src="../assets/icons/menu.svg" alt="humberger menu">
-    </button>
+        <details class="site-menu">
+            <summary aria-label="Ouvrir le menu de navigation">
+                <img src="assets/icons/menu.svg" alt="">
+            </summary>
+            <nav aria-label="Navigation principale">
+                <a href="index.html">Accueil</a>
+                <a href="concerts.html">Concerts</a>
+                <a href="la-salle.html">La salle</a>
+                <a href="les-abeilles-electriques.html">Les Abeilles Électriques</a>
+                <a href="nila.html">Nila</a>
+                <a href="contact.html">Contact</a>
+                <a href="mentions-legales.html">Mentions légales</a>
+            </nav>
+        </details>
     </header>
-    <div>
-        <img src="../medias/accroche.jpg" alt="Accroche">
-    </div>
-    <div>
-        <p>Salle de musiques actuelles</p>
-        <h1>Du son, de la sueur, et la scène à deux mètres.</h1>
-        <p>Dans une ancienne centrale électrique, une salle de 400 places qui accueille chaque saison 60 concerts, des groupes de la région aux tournées européennes.</p>
-        <form action="../concerts.html">
-    <button type="submit">
-        Voir la programmation
-        <img src="../assets/icons/fleche.svg" alt="Flèche vers la droite">
-    </button>
-</form>
-    </div>
+
+    <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-content">
+            <strong class="hero-label">Salle de musiques actuelles</strong>
+            <h1 id="hero-title">Du son, de la sueur, et la scène à deux mètres.</h1>
+            <p>Dans une ancienne centrale électrique, une salle de 400 places qui accueille chaque saison 60 concerts, des groupes de la région aux tournées européennes.</p>
+            <form action="concerts.html">
+                <button class="action-button" type="submit">
+                    Voir la programmation
+                    <img src="assets/icons/fleche.svg" alt="">
+                </button>
+            </form>
+        </div>
+    </section>
         <h2>Les prochains concerts</h2>
         <p>Billets en vente à la billetterie, et sur place les soirs de concert dans la limite des places disponibles.</p>
-    <a href="les-abeilles-electriques.html">
-        <img src="../medias/item-1-les-abeilles-electriques.jpg" alt="Les Abeilles Electriques">
-        <p>Les Abeilles Electriques</p>
-        <img src="../assets/icons/calendrier.svg" alt="Horloge">
-        <time datetime="2027-01-15">Ven. 15 janv. · 20 h 30</time>
-        <img src="../assets/icons/lieu.svg" alt="lieu">
-        <p>Grande salle · 18 €</p>
-    </a>
-        <div>
-        <img src="../medias/item-3-kassim-et-la-Fanfare-du-Nord.jpg" alt="Kassim">
-        <p>Kassim et la Fanfare du Nord</p>
-        <img src="../assets/icons/calendrier.svg" alt="Horloge">
-        <time datetime="2027-01-15">Jeu. 21 janv. · 20 h</time>
-        <img src="../assets/icons/lieu.svg" alt="lieu">
-        <p>Club · 12 €</p>
+    <div class="concert-list">
+        <a href="les-abeilles-electriques.html">
+            <div class="concert-details">
+                <img src="medias/item-1-les-abeilles-electriques.jpg" alt="Les Abeilles Electriques">
+                <p class="genre-tag"><strong>Rock</strong></p>
+                <p><strong>Les Abeilles Electriques</strong></p>
+                <div class="concert-date">
+                    <img src="assets/icons/calendrier.svg" alt="">
+                    <time datetime="2027-01-15">Ven. 15 janv. · 20 h 30</time>
+                </div>
+                <div class="concert-venue">
+                    <img src="assets/icons/lieu.svg" alt="">
+                    <p>Grande salle · 18 €</p>
+                </div>
+            </div>
+        </a>
+        <div class="concert-details">
+            <img src="medias/item-3-kassim-et-la-fanfare-du-nord.jpg" alt="Kassim et la Fanfare du Nord">
+            <p class="genre-tag"><strong>Jazz</strong></p>
+            <p><strong>Kassim et la Fanfare du Nord</strong></p>
+            <div class="concert-date">
+                <img src="assets/icons/calendrier.svg" alt="">
+                <time datetime="2027-01-15">Jeu. 21 janv. · 20 h</time>
+            </div>
+            <div class="concert-venue">
+                <img src="assets/icons/lieu.svg" alt="">
+                <p>Club · 12 €</p>
+            </div>
+        </div>
     </div>
 
     <form action="../concerts.html">
@@ -55,6 +80,7 @@
 </form>
 
 <div>
+    <h2>Un soir de concert</h2>
 <ol>
   <li>
     <strong>Vous prenez votre billet</strong>
@@ -75,24 +101,32 @@
 <h2>Devenir bénévole</h2>
 <p>Accueil, bar, loges, affichage : 80 bénévoles font vivre la salle. En échange, vous assistez aux concerts, et vous découvrez l’envers du décor.</p>
 <form action="../contact.html">
-    <button type="submit">
+    <button class="action-button" type="submit">
         Rejoindre les bénévoles
-        <img src="../assets/icons/fleche.svg" alt="Flèche vers la droite">
+        <img src="assets/icons/fleche.svg" alt="">
     </button>
 </form>
     <footer>
-        <img src="../assets/icons/logo-eclair.svg" alt="Logo de l'entreprise">
+    <div class="footer-brand">
+        <span class="footer-icon footer-icon-logo" aria-hidden="true"></span>
         <h3>haut tension</h3>
+    </div>
         <p>Salle de musiques actuelles</p>
         <p>3 rue de la Centrale, 25700 Valentigney</p>
         <p>billetterie du mardi au vendredi, 14 h – 18 h · les soirs de concert dès l’ouverture des portes</p>
-        <p>billetterie@haute-tension.fr</p>
-        <p>03 51 01 00 55</p>
+        <div class="footer-contact">
+            <span class="footer-icon footer-icon-email" aria-hidden="true"></span>
+            <p>billetterie@haute-tension.fr</p>
+        </div>
+        <div class="footer-contact">
+            <span class="footer-icon footer-icon-phone" aria-hidden="true"></span>
+            <p>03 51 01 00 55</p>
+        </div>
         <a href="../concerts.html">Programme</a><br>
         <a href="../contact.html">Contact</a><br>
         <a href="../la-salle.html">La Salle</a><br>
         <a href="../mentions-legales.html">Mentions légales</a><br>
-        <p>© 2027 Haute Tension — association loi 1901</p>
+        <p class="footer-copyright">© 2027 Haute Tension — association loi 1901</p>
     </footer>
 </body>
 </html>
