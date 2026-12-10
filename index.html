@@ -10,20 +10,17 @@
     <header>
         <img src="assets/icons/logo-eclair.svg" alt="Logo de l'entreprise">
         <p>haut tension</p>
-        <details class="site-menu">
-            <summary aria-label="Ouvrir le menu de navigation">
-                <img src="assets/icons/menu.svg" alt="">
-            </summary>
-            <nav aria-label="Navigation principale">
-                <a href="index.html">Accueil</a>
-                <a href="concerts.html">Concerts</a>
-                <a href="la-salle.html">La salle</a>
-                <a href="les-abeilles-electriques.html">Les Abeilles Électriques</a>
-                <a href="nila.html">Nila</a>
-                <a href="contact.html">Contact</a>
-                <a href="mentions-legales.html">Mentions légales</a>
-            </nav>
-        </details>
+        <button class="site-menu-trigger" type="button" popovertarget="site-menu-panel" aria-label="Ouvrir le menu de navigation">
+            <img src="assets/icons/menu.svg" alt="">
+        </button>
+        <nav class="site-menu" id="site-menu-panel" popover="auto" aria-label="Navigation principale">
+            <button class="site-menu-close" type="button" popovertarget="site-menu-panel" popovertargetaction="hide">Fermer le menu</button>
+            <a href="index.html">Accueil</a>
+            <a href="concerts.html">La programmation</a>
+            <a href="la-salle.html">La salle</a>
+            <a href="contact.html">Contact</a>
+            <a href="mentions-legales.html">Mentions légales</a>
+        </nav>
     </header>
 
     <section class="hero" aria-labelledby="hero-title">

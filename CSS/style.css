@@ -436,52 +436,77 @@ header > img {
   height: 2rem;
 }
 
-.site-menu {
+.site-menu-trigger {
   margin-left: auto;
-}
-
-.site-menu summary {
-  list-style: none;
-  cursor: pointer;
   padding: var(--spacing-8);
+  border: 0;
+  background: transparent;
+  cursor: pointer;
 }
 
-.site-menu summary::-webkit-details-marker {
-  display: none;
-}
-
-.site-menu summary img {
+.site-menu-trigger img {
   display: block;
   width: 2rem;
   height: 2rem;
 }
 
-.site-menu summary:focus-visible,
-.site-menu nav a:focus-visible {
-  outline: 2px solid var(--color-primary);
+.site-menu-trigger:focus-visible,
+.site-menu-close:focus-visible,
+.site-menu a:focus-visible {
+  outline: 2px solid var(--color-secondary);
   outline-offset: 3px;
 }
 
-.site-menu nav {
-  position: absolute;
-  z-index: 20;
-  top: 100%;
-  right: 0;
-  display: grid;
-  min-width: 13rem;
-  padding: var(--spacing-8);
+.site-menu {
+  position: fixed;
+  inset: 0;
+  box-sizing: border-box;
+  width: 100vw;
+  height: 100vh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: var(--spacing-32) var(--spacing-20);
+  border: 0;
   background-color: var(--color-background-2);
-  box-shadow: 0 4px 12px var(--color-overlay-2);
+  color: var(--color-text-text-inverse);
 }
 
-.site-menu nav a {
+.site-menu:popover-open {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-20);
+}
+
+.site-menu-close {
+  position: absolute;
+  top: var(--spacing-20);
+  right: var(--spacing-20);
+  padding: var(--spacing-12);
+  border: 1px solid var(--color-text-text-inverse);
+  color: var(--color-text-text-inverse);
+  background: transparent;
+  font: inherit;
+  cursor: pointer;
+}
+
+.site-menu a {
+  margin-left: var(--spacing-20);
   padding: var(--spacing-12);
   color: var(--color-text-text-inverse);
+  font-size: var(--font-size-heading-3);
+  text-align: center;
   text-decoration: none;
 }
 
-.site-menu nav a:hover {
-  background-color: var(--color-overlay-2);
+.site-menu a:hover {
+  color: var(--color-secondary);
+}
+
+.site-menu::backdrop {
+  background-color: var(--color-background-2);
 }
 
 h1 {
