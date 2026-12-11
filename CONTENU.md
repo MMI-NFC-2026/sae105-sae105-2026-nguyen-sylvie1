@@ -39,7 +39,7 @@ Ce fichier donne aussi ce que les wireframes ne montrent pas en entier : toutes 
 - Titre : Du son, de la sueur, et la scène à deux mètres.
 - Chapô : Dans une ancienne centrale électrique, une salle de 400 places qui accueille chaque saison 60 concerts, des groupes de la région aux tournées européennes.
 - Bouton : Voir la programmation
-- Photo : `medias/accroche.jpg` — une foule devant une scène éclairée, mains levées.
+- Photo : `medias/accroche.webp` — une foule devant une scène éclairée, mains levées.
 
 **La liste**
 - Titre : Les prochains concerts
@@ -49,17 +49,17 @@ Ce fichier donne aussi ce que les wireframes ne montrent pas en entier : toutes 
     - Étiquette : Rock
     - Ligne 1 : Ven. 15 janv. · 20 h 30
     - Ligne 2 : Grande salle · 18 €
-    - Photo : `medias/item-1-les-abeilles-electriques.jpg` — une guitariste sur scène, lumières chaudes
+    - Photo : `medias/item-1-les-abeilles-electriques.webp` — une guitariste sur scène, lumières chaudes
   - **Nila**
     - Étiquette : Électro
     - Ligne 1 : Sam. 16 janv. · 22 h
     - Ligne 2 : Grande salle · 15 €
-    - Photo : `medias/item-2-nila.jpg` — des machines et des synthétiseurs éclairés
+    - Photo : `medias/item-2-nila.webp` — des machines et des synthétiseurs éclairés
   - **Kassim et la Fanfare du Nord**
     - Étiquette : Jazz
     - Ligne 1 : Jeu. 21 janv. · 20 h
     - Ligne 2 : Club · 12 €
-    - Photo : `medias/item-3-kassim-et-la-fanfare-du-nord.jpg` — des cuivres sur scène
+    - Photo : `medias/item-3-kassim-et-la-fanfare-du-nord.webp` — des cuivres sur scène
 - Bouton : Toute la programmation
 
 **Un soir de concert**
@@ -94,32 +94,32 @@ Ce fichier donne aussi ce que les wireframes ne montrent pas en entier : toutes 
   - Étiquette : Rock
   - Ligne 1 : Ven. 15 janv. · 20 h 30
   - Ligne 2 : Grande salle · 18 €
-  - Photo : `medias/item-1-les-abeilles-electriques.jpg` — une guitariste sur scène, lumières chaudes
+  - Photo : `medias/item-1-les-abeilles-electriques.webp` — une guitariste sur scène, lumières chaudes
 - **Nila**
   - Étiquette : Électro
   - Ligne 1 : Sam. 16 janv. · 22 h
   - Ligne 2 : Grande salle · 15 €
-  - Photo : `medias/item-2-nila.jpg` — des machines et des synthétiseurs éclairés
+  - Photo : `medias/item-2-nila.webp` — des machines et des synthétiseurs éclairés
 - **Kassim et la Fanfare du Nord**
   - Étiquette : Jazz
   - Ligne 1 : Jeu. 21 janv. · 20 h
   - Ligne 2 : Club · 12 €
-  - Photo : `medias/item-3-kassim-et-la-fanfare-du-nord.jpg` — des cuivres sur scène
+  - Photo : `medias/item-3-kassim-et-la-fanfare-du-nord.webp` — des cuivres sur scène
 - **Tremplin jeunes talents**
   - Étiquette : Tous styles
   - Ligne 1 : Sam. 23 janv. · 19 h
   - Ligne 2 : Grande salle · gratuit
-  - Photo : `medias/item-4-tremplin-jeunes-talents.jpg` — un jeune groupe en répétition
+  - Photo : `medias/item-4-tremplin-jeunes-talents.webp` — un jeune groupe en répétition
 - **Mira Loup**
   - Étiquette : Chanson
   - Ligne 1 : Ven. 29 janv. · 20 h 30
   - Ligne 2 : Club · 14 €
-  - Photo : `medias/item-5-mira-loup.jpg` — une chanteuse au micro, lumière douce
+  - Photo : `medias/item-5-mira-loup.webp` — une chanteuse au micro, lumière douce
 - **Bruit Blanc**
   - Étiquette : Rap
   - Ligne 1 : Sam. 6 févr. · 21 h
   - Ligne 2 : Grande salle · 20 €
-  - Photo : `medias/item-6-bruit-blanc.jpg` — un rappeur et une foule en contre-jour
+  - Photo : `medias/item-6-bruit-blanc.webp` — un rappeur et une foule en contre-jour
 
 ## Fiche 1 — `les-abeilles-electriques.html`
 
@@ -127,7 +127,7 @@ Ce fichier donne aussi ce que les wireframes ne montrent pas en entier : toutes 
 - Étiquette : Rock
 - Titre : Les Abeilles Électriques
 - Chapô : Quatre musiciennes de Besançon, des guitares saturées et des refrains qu’on chante dès le deuxième couplet. Leur premier album, Essaim, sort ce printemps.
-- Photo : `medias/item-1-les-abeilles-electriques.jpg` — une guitariste sur scène, lumières chaudes
+- Photo : `medias/item-1-les-abeilles-electriques.webp` — une guitariste sur scène, lumières chaudes
   - Légende : Les Abeilles Électriques en répétition, dans la salle du Club.
 
 **Infos pratiques**
@@ -149,15 +149,15 @@ Ce fichier donne aussi ce que les wireframes ne montrent pas en entier : toutes 
 La grande salle est accessible en fauteuil, avec une plateforme surélevée près de la régie. Signalez-vous à la billetterie : une place vous est réservée, avec votre accompagnant.
 
 **En images**
-- Photo : `medias/fiche-1-galerie-1.jpg` — une batterie sur scène en contre-jour
-- Photo : `medias/fiche-1-galerie-2.jpg` — le public pendant un concert rock
+- Photo : `medias/fiche-1-galerie-1.webp` — une batterie sur scène en contre-jour
+- Photo : `medias/fiche-1-galerie-2.webp` — le public pendant un concert rock
 
 **Un autre concert ?**
 - **Nila**
   - Étiquette : Électro
   - Ligne 1 : Sam. 16 janv. · 22 h
   - Ligne 2 : Grande salle · 15 €
-  - Photo : `medias/item-2-nila.jpg` — des machines et des synthétiseurs éclairés
+  - Photo : `medias/item-2-nila.webp` — des machines et des synthétiseurs éclairés
 
 ## Fiche 2 — `nila.html`
 
@@ -165,7 +165,7 @@ La grande salle est accessible en fauteuil, avec une plateforme surélevée prè
 - Étiquette : Électro
 - Titre : Nila
 - Chapô : Des nappes de synthés, des voix enregistrées dans les rues de Montbéliard et un live qui ne ressemble jamais au précédent. Nila revient là où tout a commencé.
-- Photo : `medias/item-2-nila.jpg` — des machines et des synthétiseurs éclairés
+- Photo : `medias/item-2-nila.webp` — des machines et des synthétiseurs éclairés
   - Légende : Les machines de Nila, pendant les balances.
 
 **Infos pratiques**
@@ -187,15 +187,15 @@ La grande salle est accessible en fauteuil, avec une plateforme surélevée prè
 Spectacle avec lumières stroboscopiques, signalé à l’entrée. La salle est accessible en fauteuil : prévenez la billetterie.
 
 **En images**
-- Photo : `medias/fiche-2-galerie-1.jpg` — des lasers au-dessus d’une foule
-- Photo : `medias/fiche-2-galerie-2.jpg` — des mains sur une table de mixage
+- Photo : `medias/fiche-2-galerie-1.webp` — des lasers au-dessus d’une foule
+- Photo : `medias/fiche-2-galerie-2.webp` — des mains sur une table de mixage
 
 **Un autre concert ?**
 - **Les Abeilles Électriques**
   - Étiquette : Rock
   - Ligne 1 : Ven. 15 janv. · 20 h 30
   - Ligne 2 : Grande salle · 18 €
-  - Photo : `medias/item-1-les-abeilles-electriques.jpg` — une guitariste sur scène, lumières chaudes
+  - Photo : `medias/item-1-les-abeilles-electriques.webp` — une guitariste sur scène, lumières chaudes
 
 ## La salle — `la-salle.html`
 

@@ -198,7 +198,7 @@ textarea {
   color: #ffffff;
   background:
     linear-gradient(var(--color-overlay-1), var(--color-overlay-1)),
-    url("../medias/accroche.jpg") center / cover no-repeat;
+    url("../medias/accroche.webp") center / cover no-repeat;
 }
 
 .artist-hero {
@@ -209,13 +209,13 @@ textarea {
 .artist-hero-abeilles {
   background:
     linear-gradient(var(--color-overlay-1), var(--color-overlay-1)),
-    url("../medias/item-1-les-abeilles-electriques.jpg") center / cover no-repeat;
+    url("../medias/item-1-les-abeilles-electriques.webp") center / cover no-repeat;
 }
 
 .artist-hero-nila {
   background:
     linear-gradient(var(--color-overlay-1), var(--color-overlay-1)),
-    url("../medias/item-2-nila.jpg") center / cover no-repeat;
+    url("../medias/item-2-nila.webp") center / cover no-repeat;
 }
 
 .hero-content {
@@ -1011,7 +1011,7 @@ body[data-page="accueil"] .hero,
       #0d0d0d8c 45%,
       #0d0d0deb 100%
     ),
-    url("../medias/accroche.jpg") center / cover no-repeat;
+    url("../medias/accroche.webp") center / cover no-repeat;
 }
 
 .hero > * {
@@ -1281,13 +1281,13 @@ body[data-page="accueil"] .hero,
 }
 
 .artist-hero-abeilles {
-  background-image: url("../medias/item-1-les-abeilles-electriques.jpg");
+  background-image: url("../medias/item-1-les-abeilles-electriques.webp");
   background-position: center;
   background-size: cover;
 }
 
 .artist-hero-nila {
-  background-image: url("../medias/item-2-nila.jpg");
+  background-image: url("../medias/item-2-nila.webp");
   background-position: center;
   background-size: cover;
 }
