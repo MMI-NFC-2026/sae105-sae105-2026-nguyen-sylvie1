@@ -29,6 +29,7 @@
     </header>
     <p class="text-small-regular">Accueil / La programmation / Les Abeilles Électriques</p>
     <section class="hero artist-hero artist-hero-abeilles" aria-labelledby="abeilles-title">
+        <button class="artist-hero-image-trigger" type="button" data-full-img="medias/item-1-les-abeilles-electriques.webp" data-full-alt="Les Abeilles Électriques en répétition, dans la salle du Club" data-full-caption="Les Abeilles Électriques en répétition, dans la salle du Club." aria-label="Agrandir la photo des Abeilles Électriques"></button>
         <div class="hero-content">
             <p class="hero-label"><strong>Rock</strong></p>
             <h1 id="abeilles-title">les abeilles electriques</h1>
@@ -50,7 +51,7 @@
     </div>
     <a class="action-button artist-event-reservation" href="contact.html">
         Réserver une place
-        <img src="assets/icons/fleche.svg" alt="" aria-hidden="true">
+        <img src="assets/icons/fleche-droite.svg" alt="" aria-hidden="true">
     </a>
     <div class="feature-section">
         <h2>Ce qui vous attend</h2>
@@ -65,8 +66,8 @@
     <p>La grande salle est accessible en fauteuil, avec une plateforme surélevée près de la régie. Signalez-vous à la billetterie : une place vous est réservée, avec votre accompagnant.</p>
     <h2>En images</h2>
     <div class="artist-gallery">
-        <img src="../medias/fiche-1-galerie-1.webp" alt="Image 1">
-        <img src="../medias/fiche-1-galerie-2.webp" alt="Image 2">
+        <img src="../medias/fiche-1-galerie-1.webp" alt="Batterie sur scène en contre-jour" data-full-img="medias/fiche-1-galerie-1.webp">
+        <img src="../medias/fiche-1-galerie-2.webp" alt="Public pendant un concert rock" data-full-img="medias/fiche-1-galerie-2.webp">
     </div>
     <h2>Un autre concert?</h2>
     <div class="concert" data-style="electro" data-month="janvier">
@@ -112,5 +113,17 @@
         <a href="../la-salle.html">La Salle</a><br
         <a href="mentions-legales.html">Mentions légales</a><br>
         <p class="footer-copyright">© 2027 Haute Tension — association loi 1901</p><br>
+    <dialog id="lightbox" aria-label="Visionneuse photo">
+        <figure class="lightbox-figure">
+            <img src="" alt="">
+            <figcaption class="lightbox-caption"></figcaption>
+        </figure>
+        <div class="lightbox-controls">
+            <button type="button" data-lightbox-prev aria-label="Afficher la photo précédente"><img src="assets/icons/fleche-gauche.svg" alt="">Précédente</button>
+            <button type="button" data-lightbox-close aria-label="Fermer la photo agrandie">Fermer</button>
+            <button type="button" data-lightbox-next aria-label="Afficher la photo suivante">Suivante<img src="assets/icons/fleche-droite.svg" alt=""></button>
+        </div>
+    </dialog>
+    <script src="script.js"></script>
 </body>
 </html>

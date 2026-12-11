@@ -29,6 +29,7 @@
     </header>
     <p class="text-small-regular">Accueil / La programmation / Nila</p>
     <section class="hero artist-hero artist-hero-nila" aria-labelledby="nila-title">
+        <button class="artist-hero-image-trigger" type="button" data-full-img="medias/item-2-nila.webp" data-full-alt="Les machines de Nila, pendant les balances" data-full-caption="Les machines de Nila, pendant les balances." aria-label="Agrandir la photo de Nila"></button>
         <div class="hero-content">
             <p class="hero-label"><strong>Electro</strong></p>
             <h1 id="nila-title">Nila</h1>
@@ -52,7 +53,7 @@
     <p class="concert-full-message">Des places se libèrent parfois : inscrivez-vous sur la liste d’attente.</p>
     <a class="action-button artist-event-reservation" href="contact.html#objet">
         Rejoindre la liste d’attente
-        <img src="assets/icons/fleche.svg" alt="" aria-hidden="true">
+        <img src="assets/icons/fleche-droite.svg" alt="" aria-hidden="true">
     </a>
     <div class="feature-section">
         <h2>Ce qui vous attend</h2>
@@ -67,8 +68,8 @@
     <p>Spectacle avec lumières stroboscopiques, signalé à l’entrée. La salle est accessible en fauteuil : prévenez la billetterie.</p>
     <h2>En images</h2>
     <div class="artist-gallery">
-        <img src="medias/fiche-2-galerie-1.webp" alt="Lasers au-dessus d’une foule">
-        <img src="medias/fiche-2-galerie-2.webp" alt="Des mains sur une table de mixage">
+        <img src="medias/fiche-2-galerie-1.webp" alt="Lasers au-dessus d’une foule" data-full-img="medias/fiche-2-galerie-1.webp">
+        <img src="medias/fiche-2-galerie-2.webp" alt="Des mains sur une table de mixage" data-full-img="medias/fiche-2-galerie-2.webp">
     </div>
     <h2>Un autre concert?</h2>
     <div class="concert" data-style="rock" data-month="janvier">
@@ -113,5 +114,17 @@
         <a href="../la-salle.html">La Salle</a><br>
         <a href="mentions-legales.html">Mentions légales</a><br>
         <p class="footer-copyright">© 2027 Haute Tension — association loi 1901</p><br>
+    <dialog id="lightbox" aria-label="Visionneuse photo">
+        <figure class="lightbox-figure">
+            <img src="" alt="">
+            <figcaption class="lightbox-caption"></figcaption>
+        </figure>
+        <div class="lightbox-controls">
+            <button type="button" data-lightbox-prev aria-label="Afficher la photo précédente"><img src="assets/icons/fleche-gauche.svg" alt="">Précédente</button>
+            <button type="button" data-lightbox-close aria-label="Fermer la photo agrandie">Fermer</button>
+            <button type="button" data-lightbox-next aria-label="Afficher la photo suivante">Suivante<img src="assets/icons/fleche-droite.svg" alt=""></button>
+        </div>
+    </dialog>
+    <script src="script.js"></script>
 </body>
 </html>
