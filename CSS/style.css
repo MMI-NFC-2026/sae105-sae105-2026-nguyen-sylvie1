@@ -448,6 +448,12 @@ textarea {
   margin-bottom: var(--spacing-32);
 }
 
+.not-found-message {
+  font-family: var(--font-size-family-primary);
+  font-size: var(--font-size-heading-3);
+  font-weight: 600;
+}
+
 .program-button {
   border: 2px solid var(--color-border);
   padding: var(--spacing-12) var(--spacing-20);
