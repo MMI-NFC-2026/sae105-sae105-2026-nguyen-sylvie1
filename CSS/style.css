@@ -141,6 +141,9 @@ textarea {
 
 .contact-form > .action-button {
   justify-self: start;
+  width: 180px;
+  height: 48px;
+  padding-inline: var(--spacing-20);
 }
 
 .contact-consent {
@@ -270,6 +273,14 @@ textarea {
   padding: var(--spacing-4) var(--spacing-12);
   color: var(--color-text-primary);
   background-color: var(--color-surface-inverse);
+  font-family: var(--font-size-family-secondary);
+  font-size: var(--font-size-body-2);
+  font-weight: 700;
+}
+
+.concert-status {
+  margin: 0;
+  color: var(--color-primary);
   font-family: var(--font-size-family-secondary);
   font-size: var(--font-size-body-2);
   font-weight: 700;
@@ -632,6 +643,7 @@ footer h3 {
 }
 
 .artist-event-reservation {
+  margin: var(--spacing-20);
   font-family: var(--font-size-family-secondary);
   font-size: var(--font-size-body);
   font-weight: 700;
@@ -1300,9 +1312,9 @@ body[data-page="accueil"] .hero,
   display: grid;
   grid-template-columns: 1fr;
   gap: 16px;
-  width: 100%;
-  margin: 0;
-  padding: 20px;
+  width: auto;
+  margin: var(--spacing-20);
+  padding: var(--spacing-20);
   background: var(--color-surface-primary);
 }
 
@@ -1410,6 +1422,12 @@ body[data-page="concerts"] .concert-list {
   font: inherit;
 }
 
+#filtres-concerts .action-button {
+  width: 116px;
+  height: 48px;
+  padding-inline: var(--spacing-20);
+}
+
 .program-button {
   min-height: 48px;
   padding: 12px 20px;
@@ -1420,6 +1438,10 @@ body[data-page="concerts"] .concert-list {
 }
 
 /* PAGE 5 — LA SALLE */
+.salle-team-member {
+  margin-block: var(--spacing-4);
+}
+
 .page-salle .video,
 .page-salle video,
 .page-salle iframe,
@@ -1537,7 +1559,9 @@ body[data-page="concerts"] .concert-list {
 
 .contact-consent input[type="checkbox"] {
   width: 24px;
+  min-width: 24px;
   height: 24px;
+  min-height: 24px;
   margin: 0;
   border: 1.5px solid var(--color-border);
   appearance: none;
@@ -1589,6 +1613,11 @@ body[data-page="concerts"] .concert-list {
   width: 100%;
   height: 200px;
   object-fit: cover;
+}
+
+.contact-map {
+  width: calc(100% - var(--spacing-20) - var(--spacing-20));
+  margin: var(--spacing-20);
 }
 
 /* PAGE 7 — MENTIONS LÉGALES */
