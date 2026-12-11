@@ -12,7 +12,7 @@
 
 - **Nom** : Sylvie NGUYEN
 - **Groupe** : Gr B1
-- **URL du site** :
+- **URL du site** : animated-semifreddo-d1da02.netlify.app
 - **URL Figma** : https://www.figma.com/design/5fODfwBGtUwivKVHhY5F5I
 
 Les quatre champs sont obligatoires. Complète l’adresse de ton site dès ta première mise en ligne.
