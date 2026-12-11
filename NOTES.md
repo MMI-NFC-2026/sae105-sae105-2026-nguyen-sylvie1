@@ -4,12 +4,12 @@ Pour chaque section, note au fil de la semaine tes choix et tes difficultés : 
 
 ## La maquette
 
-trouver les variable et les classé. ajouter de nouveaux élément
+le plus complique c'est de trouver les variable et les classé selon leur role. ajouter de nouveaux élément
 
 ## Le HTML
 
-faire la structure du code, en ajoutant les textes et image.
-crée des boutons
+j'ai du faire la structure du code, en ajoutant les textes et image.
+crée des boutons et faire en sorte que les titre sont dans les bonnes h
 
 ## Le CSS
 
@@ -34,4 +34,6 @@ visuelle cohérent. utilisation des balises nav
 j'ai demander à l'IA de modifier mon code à fin que ça soit les attendu de la consigne du client
 
 ## L’IA
+
+
 
