@@ -1745,3 +1745,133 @@ textarea:focus-visible {
     transform: translateX(-50%);
   }
 }
+
+.site-footer,
+footer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-20);
+  padding: var(--spacing-32) var(--spacing-20) var(--spacing-24);
+}
+
+.site-footer .footer-brand,
+.site-footer .footer-contact,
+.site-footer .footer-navigation,
+footer .footer-brand,
+footer .footer-contact,
+footer .footer-navigation {
+  margin: 0;
+}
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-8);
+}
+
+.footer-contact {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-4);
+}
+
+.footer-contact p {
+  margin: 0;
+}
+
+.footer-navigation {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-12);
+}
+
+.footer-copyright {
+  margin: 0;
+}
+
+footer > br {
+  display: none;
+}
+
+@media (min-width: 600px) {
+  :root {
+    --ht-page-gutter: var(--spacing-32);
+    --ht-section-y: calc(var(--spacing-32) + var(--spacing-16));
+    --ht-section-gap: var(--spacing-24);
+  }
+
+  .page-container,
+  .page-content-inner {
+    width: min(calc(100% - var(--ht-page-gutter) - var(--ht-page-gutter)), 960px);
+  }
+
+  .home-section,
+  .program-section,
+  .editorial-section,
+  .steps-section,
+  .testimonial-section,
+  .membership-section {
+    padding: var(--ht-section-y) var(--ht-page-gutter);
+  }
+
+  .artist-page,
+  .artist-content,
+  .concert-page-content,
+  .venue-content,
+  .about-content,
+  .legal-content,
+  .mentions-content {
+    width: min(calc(100% - var(--ht-page-gutter) - var(--ht-page-gutter)), 960px);
+    margin-inline: auto;
+    padding-inline: 0;
+  }
+
+  .concert-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--ht-section-gap);
+  }
+
+  .contact-form {
+    max-width: 640px;
+  }
+
+  .site-footer,
+  footer {
+    padding: calc(var(--spacing-32) + var(--spacing-8)) var(--ht-page-gutter) var(--spacing-24);
+  }
+}
+
+@media (min-width: 900px) {
+  :root {
+    --ht-page-gutter: calc(var(--spacing-32) + var(--spacing-16));
+    --ht-section-y: calc(var(--spacing-32) + var(--spacing-32));
+  }
+
+  .page-container,
+  .page-content-inner {
+    width: min(calc(100% - var(--ht-page-gutter) - var(--ht-page-gutter)), 1120px);
+  }
+
+  .home-section,
+  .program-section,
+  .editorial-section,
+  .steps-section,
+  .testimonial-section,
+  .membership-section {
+    padding: var(--ht-section-y) var(--ht-page-gutter);
+  }
+
+  .concert-list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--spacing-24);
+  }
+
+  .artist-gallery {
+    gap: var(--spacing-16);
+  }
+
+  .site-footer,
+  footer {
+    padding: var(--ht-page-gutter);
+  }
+}
