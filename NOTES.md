@@ -35,5 +35,5 @@ j'ai demander à l'IA de modifier mon code à fin que ça soit les attendu de la
 
 ## L’IA
 
-
+j'ai demander à l'ai de faire le CSS et les ia à fait des erreur ou que ce n'est pas ce que je souhaiter et je le corriger en modifiant mon texte pour que ce que ça attend. j'ai aussi indique les variables qu'il doit utiliser et les nom des images et des fichiers
 
